@@ -1,13 +1,13 @@
 {
   "dependencies": {
     "com.umpire.unity": {
-      "version": "https://github.com/MgCohen/vsa-unity.git?path=/Packages/com.umpire.unity#v0.1.0-preview.27",
+      "version": "https://github.com/MgCohen/vsa-unity.git?path=/Packages/com.umpire.unity#d1184e579aa83552516044fda0b62953676a1053",
       "depth": 0,
       "source": "git",
       "dependencies": {
         "com.unity.ugui": "2.6.0"
       },
-      "hash": "6862fc8f7161d80df1ef06b87fa2fc8f5fa30040"
+      "hash": "d1184e579aa83552516044fda0b62953676a1053"
     },
     "com.unity.ext.nunit": {
       "version": "2.1.0",
