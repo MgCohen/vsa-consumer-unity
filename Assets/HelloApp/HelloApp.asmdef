@@ -1,0 +1,5 @@
+{
+  "name": "HelloApp",
+  "rootNamespace": "HelloApp",
+  "references": ["Hello", "Umpire.Unity"]
+}

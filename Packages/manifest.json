@@ -5,7 +5,7 @@
     "com.unity.modules.jsonserialize": "1.0.0",
     "com.unity.test-framework": "1.8.0",
     "com.unity.ugui": "2.6.0",
-    "com.umpire.unity": "https://github.com/MgCohen/vsa-unity.git?path=/Packages/com.umpire.unity#v0.1.0-preview.27",
+    "com.umpire.unity": "https://github.com/MgCohen/vsa-unity.git?path=/Packages/com.umpire.unity#v0.1.0-preview.28",
     "com.unity.pipeline": "1.0.0"
   }
 }
